@@ -11265,5 +11265,166 @@
     "result": "LOSS",
     "recorded_at": "2026-12-03T12:00:32.397819-05:00",
     "resolved_at": "2026-12-04T16:43:52.943680-05:00"
+  },
+  {
+    "date": "2026-12-06",
+    "predicted_bucket": "85-86\u00b0F",
+    "lo": 85.0,
+    "hi": 86.0,
+    "model_probability": 0.578687,
+    "confidence": "GOOD",
+    "market_price": 0.76,
+    "analog_count": 80,
+    "weather_inputs": {
+      "nbm_txn": null,
+      "nbm_bias_corrected_txn": null,
+      "nbm_xnd": null,
+      "nbm_cycle": null,
+      "nws_remaining_high": 84.0,
+      "kmia_temperature": 84.02,
+      "kmia_observed_high_today": 84.0,
+      "kmia_dewpoint": 71.06,
+      "kmia_wind_speed": 9.0,
+      "kmia_recent_trend": null,
+      "nearby_average": 83.3,
+      "nearby_delta_vs_kmia": -0.72,
+      "historical_analog_average": 84.92,
+      "historical_analog_count": 80,
+      "historical_weight": 0.5,
+      "nws_weight": 0.3,
+      "nbm_weight": 0.2,
+      "nbm_sigma": 2.31,
+      "nbm_sigma_source": "pooled"
+    },
+    "market_snapshot": {
+      "website": [
+        {
+          "label": "76-77\u00b0F",
+          "price": 0.0005,
+          "model_prob": 0.0,
+          "edge": -0.0005,
+          "lo": 76.0,
+          "hi": 77.0
+        },
+        {
+          "label": "78-79\u00b0F",
+          "price": 0.0005,
+          "model_prob": 0.0,
+          "edge": -0.0005,
+          "lo": 78.0,
+          "hi": 79.0
+        },
+        {
+          "label": "80-81\u00b0F",
+          "price": 0.0005,
+          "model_prob": 0.0,
+          "edge": -0.0005,
+          "lo": 80.0,
+          "hi": 81.0
+        },
+        {
+          "label": "82-83\u00b0F",
+          "price": 0.0005,
+          "model_prob": 0.0,
+          "edge": -0.0005,
+          "lo": 82.0,
+          "hi": 83.0
+        },
+        {
+          "label": "84-85\u00b0F",
+          "price": 0.89,
+          "model_prob": 0.6831625752317367,
+          "edge": -0.20683742476826328,
+          "lo": 84.0,
+          "hi": 85.0
+        },
+        {
+          "label": "86-87\u00b0F",
+          "price": 0.12,
+          "model_prob": 0.26568792210165343,
+          "edge": 0.14568792210165343,
+          "lo": 86.0,
+          "hi": 87.0
+        },
+        {
+          "label": "88-89\u00b0F",
+          "price": 0.0035,
+          "model_prob": 0.048222634140856646,
+          "edge": 0.04472263414085664,
+          "lo": 88.0,
+          "hi": 89.0
+        },
+        {
+          "label": "90-91\u00b0F",
+          "price": 0.0005,
+          "model_prob": 0.002687232340808446,
+          "edge": 0.002187232340808446,
+          "lo": 90.0,
+          "hi": 91.0
+        },
+        {
+          "label": "92-93\u00b0F",
+          "price": 0.0005,
+          "model_prob": 0.00023962602683513933,
+          "edge": -0.0002603739731648607,
+          "lo": 92.0,
+          "hi": 93.0
+        }
+      ],
+      "app": [
+        {
+          "label": "\u226480\u00b0F",
+          "price": 0.01,
+          "model_prob": 0.0,
+          "edge": -0.01,
+          "lo": -200.0,
+          "hi": 80.0
+        },
+        {
+          "label": "81-82\u00b0F",
+          "price": 0.01,
+          "model_prob": 0.0,
+          "edge": -0.01,
+          "lo": 81.0,
+          "hi": 82.0
+        },
+        {
+          "label": "83-84\u00b0F",
+          "price": 0.17,
+          "model_prob": 0.28603621158632986,
+          "edge": 0.11603621158632985,
+          "lo": 83.0,
+          "hi": 84.0
+        },
+        {
+          "label": "85-86\u00b0F",
+          "price": 0.76,
+          "model_prob": 0.5786869872452384,
+          "edge": -0.18131301275476164,
+          "lo": 85.0,
+          "hi": 86.0
+        },
+        {
+          "label": "87-88\u00b0F",
+          "price": 0.03,
+          "model_prob": 0.12044900444210983,
+          "edge": 0.09044900444210983,
+          "lo": 87.0,
+          "hi": 88.0
+        },
+        {
+          "label": "\u226589\u00b0F",
+          "price": 0.01,
+          "model_prob": 0.014827796726321988,
+          "edge": 0.0048277967263219874,
+          "lo": 89.0,
+          "hi": 300.0
+        }
+      ]
+    },
+    "actual_high": null,
+    "settled_bucket": null,
+    "result": null,
+    "recorded_at": "2026-12-06T12:00:59.498439-05:00"
   }
 ]
