@@ -12233,8 +12233,9 @@
       ]
     },
     "actual_high": null,
-    "settled_bucket": null,
-    "result": null,
-    "recorded_at": "2026-12-11T12:00:38.301249-05:00"
+    "settled_bucket": "71-72\u00b0F",
+    "result": "WIN",
+    "recorded_at": "2026-12-11T12:00:38.301249-05:00",
+    "resolved_at": "2026-12-13T00:26:05.843274-05:00"
   }
 ]
