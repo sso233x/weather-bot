@@ -13844,8 +13844,89 @@
       ]
     },
     "actual_high": null,
+    "settled_bucket": "\u226469\u00b0F",
+    "result": "LOSS",
+    "recorded_at": "2026-12-28T12:00:33.327284-05:00",
+    "resolved_at": "2026-12-29T12:38:13.530288-05:00"
+  },
+  {
+    "date": "2026-12-29",
+    "predicted_bucket": "70-71\u00b0F",
+    "lo": 70.0,
+    "hi": 71.0,
+    "model_probability": 0.505589,
+    "confidence": "GOOD",
+    "market_price": 0.01,
+    "analog_count": 34,
+    "weather_inputs": {
+      "nbm_txn": null,
+      "nbm_bias_corrected_txn": null,
+      "nbm_xnd": null,
+      "nbm_cycle": null,
+      "nws_remaining_high": 65.0,
+      "kmia_temperature": 59.0,
+      "kmia_observed_high_today": 59.0,
+      "kmia_dewpoint": 48.02,
+      "kmia_wind_speed": 5.0,
+      "kmia_recent_trend": null,
+      "nearby_average": 58.73,
+      "nearby_delta_vs_kmia": -0.27,
+      "historical_analog_average": 67.29,
+      "historical_analog_count": 34,
+      "historical_weight": 0.5,
+      "nws_weight": 0.3,
+      "nbm_weight": 0.2,
+      "nbm_sigma": 2.31,
+      "nbm_sigma_source": "pooled"
+    },
+    "market_snapshot": {
+      "website": [],
+      "app": [
+        {
+          "label": "70-71\u00b0F",
+          "price": 0.01,
+          "model_prob": 0.5055894872373897,
+          "edge": 0.4955894872373897,
+          "lo": 70.0,
+          "hi": 71.0
+        },
+        {
+          "label": "72-73\u00b0F",
+          "price": 0.01,
+          "model_prob": 0.02217047683465332,
+          "edge": 0.01217047683465332,
+          "lo": 72.0,
+          "hi": 73.0
+        },
+        {
+          "label": "74-75\u00b0F",
+          "price": 0.01,
+          "model_prob": 0.006516865668803722,
+          "edge": -0.0034831343311962784,
+          "lo": 74.0,
+          "hi": 75.0
+        },
+        {
+          "label": "76-77\u00b0F",
+          "price": 0.01,
+          "model_prob": 0.002704544097329245,
+          "edge": -0.007295455902670755,
+          "lo": 76.0,
+          "hi": 77.0
+        },
+        {
+          "label": "\u226578\u00b0F",
+          "price": 0.01,
+          "model_prob": 2.189757308249046e-11,
+          "edge": -0.009999999978102428,
+          "lo": 78.0,
+          "hi": 300.0
+        }
+      ]
+    },
+    "actual_high": null,
     "settled_bucket": null,
     "result": null,
-    "recorded_at": "2026-12-28T12:00:33.327284-05:00"
+    "recorded_at": "2026-12-29T12:38:13.416555-05:00"
   }
 ]
