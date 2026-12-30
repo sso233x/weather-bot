@@ -13925,8 +13925,9 @@
       ]
     },
     "actual_high": null,
-    "settled_bucket": null,
-    "result": null,
-    "recorded_at": "2026-12-29T12:38:13.416555-05:00"
+    "settled_bucket": "\u226469\u00b0F",
+    "result": "LOSS",
+    "recorded_at": "2026-12-29T12:38:13.416555-05:00",
+    "resolved_at": "2026-12-30T15:29:35.824974-05:00"
   }
 ]
